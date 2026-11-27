@@ -1,0 +1,1901 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barangay Cinco - Balayan, Batangas</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#F4F6FA;color:#333}
+header{
+  background:
+    linear-gradient(to bottom,
+      rgba(12, 40, 110, 0.88) 0%,
+      rgba(30, 90, 180, 0.62) 45%,
+      rgba(70, 140, 215, 0.38) 100%),
+    url("barangay-hall-header.jpg") center center / cover no-repeat;
+    background-position: center 50%;
+background-size: cover;
+  color:white;
+  text-align:center;
+  padding:250px 100px;
+  min-height:500px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.header-content {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.header-content h1 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.8);
+    margin-bottom: 5px;
+}
+
+.header-content p {
+    color: #f1f1f1;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding-top: 180px;
+}
+
+.header-logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.header-content h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 6px rgba(0,0,0,0.8);
+    margin: 0;
+}
+
+.header-content p {
+    color: white;
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-shadow: 1px 2px 5px rgba(0,0,0,0.9);
+    margin-top: 8px;
+}
+
+header h1{font-size:28px}
+header p{margin-top:15px}
+nav{background:transparent;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:14px 12px;position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s}
+nav.scrolled,body.admin-mode nav{background:#0a192deb}
+body.admin-mode #admin{padding-top:110px}
+nav a{color:white;text-decoration:none;padding:11px 18px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;border:1px solid rgba(255,255,255,.55);border-radius:3px;text-shadow:0 1px 3px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
+nav a:hover,nav a.active{background:#d71920;border-color:#d71920}
+.hero{background:#dcefe2;text-align:center;padding:75px 20px}
+.hero h2{color:#263238;font-size:32px;margin-bottom:15px}
+.hero p{line-height:1.7}
+.button{display:inline-block;background:#2456A6;color:white;padding:13px 22px;text-decoration:none;border-radius:5px;margin-top:20px}
+section{padding:40px 20px;scroll-margin-top:80px}
+.section-title{text-align:center;color:#2456A6;margin-bottom:25px;font-size:27px}
+.container{display:flex;justify-content:center;flex-wrap:wrap;gap:18px}
+.card{background:white;width:420px;padding:28px;border-radius:9px;border-left:5px solid #075e35;box-shadow:0 3px 8px #00000015;overflow-wrap:anywhere}
+.card h3{color:#263238;margin-bottom:12px;font-size:24px}
+.card p{margin:9px 0;line-height:1.5;font-size:17px}
+.empty{text-align:center;color:#263238;padding:25px;width:100%}
+#gallery{background:#e8f1eb}
+.facebook{text-align:center;background:#F4F6FA}
+.contact-intro{color:#5f6673;font-size:16px;line-height:1.6;max-width:620px;margin:-8px auto 30px}
+.contact-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px;text-align:left}
+.contact-card{display:flex;align-items:flex-start;gap:18px;background:white;border-radius:18px;border-left:6px solid #2456A6;padding:24px 26px;box-shadow:0 6px 18px #1a237e1f;transition:transform .3s ease,box-shadow .3s ease;overflow-wrap:anywhere}
+.contact-card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #1a237e30}
+.contact-icon{flex:0 0 52px;width:52px;height:52px;border-radius:14px;background:#e8eefa;color:#2456A6;display:flex;align-items:center;justify-content:center}
+.contact-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contact-info{min-width:0}
+.contact-label{font-size:11px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;color:#aab0bd;margin-bottom:4px}
+.contact-card h3{color:#1a2a6c;font-size:19px;font-weight:800;line-height:1.3;margin:0 0 8px}
+.contact-card a{display:block;text-decoration:none}
+.contact-phone{color:#2456A6;font-weight:bold;font-size:16px;line-height:1.6}
+.contact-phone:hover{text-decoration:underline}
+.contact-email{color:#5f6673;font-size:14px;margin-top:4px}
+.contact-email:hover{color:#2456A6;text-decoration:underline}
+.fb-follow{margin-top:38px}
+.fb-follow p{color:#5f6673;margin-bottom:4px}
+.fb-link{display:inline-block;background:#2456A6;color:white;text-decoration:none;padding:14px 22px;border-radius:6px;margin-top:12px;font-weight:bold;transition:background .2s,transform .2s}
+.fb-link:hover{background:#d71920;transform:translateY(-2px)}
+#admin{background:#e8f1eb}
+.admin-box{max-width:650px;margin:auto;background:white;padding:25px;border-radius:10px}
+.admin-box h3{color:#2456A6;margin-bottom:15px}
+label{display:block;margin-top:15px;font-weight:bold}
+input,textarea,select{width:100%;padding:12px;margin-top:7px;border:1px solid #ccc;border-radius:5px;font-size:15px}
+textarea{min-height:100px;resize:vertical}
+button{cursor:pointer}
+.btn{padding:11px 16px;border:0;border-radius:5px;color:white;font-weight:bold;margin-top:12px}
+.green{background:#075e35}
+.red{background:#c62828}
+.yellow{background:#e6a817}
+.gray{background:#777}
+.full{width:100%}
+.admin-post{border:1px solid #ddd;padding:15px;border-radius:7px;margin-top:12px;overflow-wrap:anywhere}
+.admin-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filter-btn{background:white;color:#2456A6;border:1px solid #2456A6;border-radius:20px;padding:9px 16px;font-weight:bold;font-size:13px;font-family:inherit;cursor:pointer;transition:background .2s,color .2s}
+.filter-btn:hover{background:#e8eefa}
+.filter-btn.active{background:#2456A6;color:white}
+#uploadBtn{background:#2456A6}
+.admin-post h4{color:#2456A6;margin-bottom:8px}
+.admin-post button{margin-right:5px}
+#adminPanel{display:none}
+[hidden]{display:none!important}
+#admin{min-height:70vh}
+#loginPanel{max-width:420px;margin:auto}
+#status{margin-top:12px;font-weight:bold;text-align:center}
+footer{background:#0a192deb;color:white;text-align:center;padding:22px;line-height:1.8}
+.small{font-size:13px;color:#666;margin-top:8px}
+/* ===== Captain section ===== */
+.captain{background:linear-gradient(135deg,#0a192d 0%,#12296b 100%);color:white;padding:90px 20px 80px;overflow:hidden}
+.captain-inner{max-width:1050px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.captain-text{text-align:left}
+.captain-welcome{font-size:20px;font-weight:600;color:#bcd0f2;margin:0 0 14px}
+.captain-name{font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,5.2vw,58px);line-height:1.08;font-weight:700;color:white;margin:0}
+.captain-role{display:inline-block;margin:18px 0 22px;padding:6px 0 6px 14px;border-left:5px solid #d71920;font-size:19px;font-weight:bold;letter-spacing:.5px;color:white}
+.captain-line{font-size:20px;font-weight:bold;color:white;margin-bottom:6px}
+.captain-text p{line-height:1.7;color:#dbe6fa;max-width:480px}
+.captain-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.captain-actions .button{margin-top:0;background:#d71920;transition:background .2s,transform .2s}
+.captain-actions .button:hover{background:#b3121a;transform:translateY(-2px)}
+.captain-actions .button.ghost{background:transparent;border:1px solid rgba(255,255,255,.6)}
+.captain-actions .button.ghost:hover{background:rgba(255,255,255,.12)}
+.captain-photo{position:relative;justify-self:center;width:100%;max-width:380px;aspect-ratio:4/5;border-radius:190px 190px 20px 20px;background:radial-gradient(circle at 50% 30%,#3d72c9 0%,#1d4290 60%,#14307a 100%);animation:captain-in .8s ease both}
+.captain-photo::before{content:"";position:absolute;inset:0;border:3px solid #d71920;border-radius:inherit;transform:translate(14px,14px);z-index:-1}
+.captain-photo img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:93%;width:auto;max-width:none;display:block}
+.captain-photo{overflow:visible}
+.captain-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 18px 40px #0006}
+@keyframes captain-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:820px){
+.captain{padding:80px 18px 60px}
+.captain-inner{grid-template-columns:1fr;gap:40px}
+.captain-photo{order:-1;max-width:300px;margin-right:14px}
+.captain-text{text-align:center}
+.captain-text p{margin-left:auto;margin-right:auto}
+.captain-actions{justify-content:center}
+.captain-role{border-left:0;border-bottom:4px solid #d71920;padding:0 0 6px}
+}
+@media(prefers-reduced-motion:reduce){.captain-photo{animation:none}}
+/* ===== Interactive sections ===== */
+.section-title::after{content:"";display:block;width:60px;height:4px;border-radius:2px;background:#d71920;margin:10px auto 0}
+.reveal{opacity:0}
+.reveal.show{opacity:1;animation:rise .6s ease backwards;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+.post-card{width:400px;padding:0;border-left:0;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #1a237e1f;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.post-card:hover{transform:translateY(-8px);box-shadow:0 16px 30px #1a237e30}
+.post-banner{position:relative;height:170px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#1a2a6c,#2456A6)}
+.post-card.is-schedule .post-banner{background:linear-gradient(135deg,#b3121a,#e8542a)}
+.post-banner::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(255,255,255,.22),transparent 55%);pointer-events:none}
+.post-banner.has-image{height:220px;background:#e8eaf6}
+.post-banner.has-image::after{background:linear-gradient(to bottom,rgba(8,14,40,.35),rgba(8,14,40,0) 45%)}
+.post-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.post-card:hover .post-banner img{transform:scale(1.06)}
+.post-banner{overflow:hidden}
+.post-date{position:absolute;top:16px;left:16px;z-index:1;background:white;color:#1a2a6c;font-size:13px;font-weight:bold;padding:7px 14px;border-radius:20px;box-shadow:0 2px 6px #0003}
+.post-body{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
+.post-card h3{color:#1a2a6c;font-size:22px;font-weight:800;text-transform:uppercase;line-height:1.3;margin:0 0 10px}
+.post-label{font-size:12px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#aab0bd;margin:0 0 14px}
+.post-card .card-details{font-size:16px;line-height:1.7;color:#5f6673;margin:0 0 18px;white-space:pre-line}
+.card-details.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more-btn{background:none;border:0;color:#2456A6;font-weight:bold;font-size:15px;padding:0;margin-top:auto;align-self:flex-start;font-family:inherit}
+.more-btn:hover{text-decoration:underline}
+
+.service-card{width:400px;background:white;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #1a237e1f;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 16px 30px #1a237e30}
+.service-img{width:100%;height:220px;object-fit:cover;display:block;background:#e8eaf6}
+.service-body{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
+.service-card h3{color:#1a2a6c;font-size:22px;font-weight:800;text-transform:uppercase;line-height:1.3;margin:0 0 10px}
+.service-label{font-size:12px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#aab0bd;margin-bottom:14px}
+.service-info{font-size:16px;line-height:1.7;color:#5f6673;margin-bottom:18px}
+.service-link{margin-top:auto;font-weight:bold;color:#2456A6;text-decoration:none;font-size:15px}
+.service-link:hover{text-decoration:underline}
+
+.photo-card{position:relative;width:300px;height:400px;border-radius:22px;overflow:hidden;background:#0a192d;box-shadow:0 6px 18px #0a192d40;cursor:zoom-in;transition:transform .3s ease,box-shadow .3s ease}
+.photo-card:hover,.photo-card:focus-visible{transform:translateY(-8px);box-shadow:0 16px 30px #0a192d60;outline:none}
+.photo-wrap{position:absolute;inset:0;overflow:hidden}
+.photo-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.photo-card:hover .photo-wrap img,.photo-card:focus-visible .photo-wrap img{transform:scale(1.08)}
+.photo-wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,14,40,.92) 0%,rgba(8,14,40,.55) 30%,rgba(8,14,40,0) 62%);pointer-events:none}
+.photo-view{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(21,67,160,.93) 0%,rgba(36,86,166,.78) 100%);opacity:0;transition:opacity .35s ease;pointer-events:none}
+.photo-card:hover .photo-view,.photo-card:focus-visible .photo-view{opacity:1}
+.photo-badge{position:absolute;top:18px;left:18px;z-index:3;background:#d71920;color:white;font-size:13px;font-weight:bold;padding:8px 16px;border-radius:20px;box-shadow:0 2px 6px #0004}
+.photo-info{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:24px 26px 26px;color:white;text-align:left}
+.photo-caption{color:white;font-size:24px;font-weight:800;text-transform:uppercase;line-height:1.2;margin:0;text-shadow:0 2px 6px rgba(0,0,0,.45);overflow-wrap:anywhere}
+.photo-more{display:block;max-height:0;opacity:0;overflow:hidden;font-weight:bold;font-size:15px;margin-top:0;transition:max-height .35s ease,opacity .35s ease,margin-top .35s ease}
+.photo-card:hover .photo-more,.photo-card:focus-visible .photo-more{max-height:30px;opacity:1;margin-top:12px}
+
+.owner-only{display:none}
+body.owner-mode .owner-only{display:inline-flex;align-items:center}
+.section-head{position:relative}
+.add-btn{position:absolute;right:28px;top:-4px;background:#2456A6;color:white;border:0;border-radius:24px;padding:11px 20px;font-weight:bold;font-size:14px;font-family:inherit;cursor:pointer;box-shadow:0 3px 10px #0003;transition:background .2s,transform .2s}
+.add-btn:hover{background:#d71920;transform:translateY(-2px)}
+.service-card{position:relative}
+.card-remove{margin:0;position:absolute;top:14px;right:14px;z-index:2;background:#d71920;color:white;border:0;border-radius:20px;padding:7px 14px;font-weight:bold;font-size:13px;font-family:inherit;cursor:pointer;box-shadow:0 2px 6px #0004}
+.service-img.no-img{display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#1a2a6c,#2456A6)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:300;background:#0a192d;color:white;padding:13px 22px;border-radius:30px;font-weight:bold;font-size:15px;box-shadow:0 8px 24px #0006;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.add-btn{position:static;margin:0 auto 18px}.section-head{display:flex;flex-direction:column}}
+.modal-overlay{position:fixed;inset:0;z-index:200;background:rgba(5,12,22,.6);display:flex;align-items:center;justify-content:center;padding:20px;animation:fade .2s ease}
+.modal-box{background:white;border-radius:16px;width:100%;max-width:420px;padding:32px 28px 26px;text-align:center;box-shadow:0 20px 50px #0007;animation:pop .25s ease}
+.modal-icon{width:64px;height:64px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:30px;background:#fff3d1}
+.modal-box.danger .modal-icon{background:#fde3e4}
+.modal-box h3{color:#1a2a6c;font-size:22px;margin:0 0 10px}
+.modal-box p{color:#5f6673;font-size:16px;line-height:1.6;margin:0}
+.modal-box input{width:100%;margin-top:16px;padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px;font-family:inherit}
+.modal-actions{display:flex;gap:12px;margin-top:24px}
+.modal-actions .btn{flex:1;margin-top:0;padding:13px 10px;font-size:15px;font-family:inherit;cursor:pointer}
+.form-modal{max-width:480px;max-height:92vh;overflow-y:auto;text-align:left}
+.form-modal h3{text-align:center}
+.form-modal label{display:block;font-weight:bold;color:#263238;margin:14px 0 6px;font-size:14px}
+.form-modal input,.form-modal textarea{width:100%;margin-top:0;padding:11px;border:1px solid #ccc;border-radius:8px;font-size:15px;font-family:inherit}
+.form-modal textarea{min-height:110px;resize:vertical}
+.modal-error{color:#d71920;font-weight:bold;font-size:14px;margin-top:12px;text-align:center}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+#lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,12,22,.92);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+#lightbox .lb-img{max-width:92vw;max-height:78vh;border-radius:8px;box-shadow:0 10px 40px #000a}
+#lightbox .lb-caption{color:white;margin-top:14px;text-align:center;font-weight:bold;max-width:80vw}
+#lightbox button{position:absolute;background:rgba(255,255,255,.15);color:white;border:0;border-radius:50%;width:46px;height:46px;font-size:24px;transition:background .2s}
+#lightbox button:hover{background:#d71920}
+#lightbox .lb-close{top:18px;right:18px}
+#lightbox .lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+#lightbox .lb-next{right:18px;top:50%;transform:translateY(-50%)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1}.reveal.show{animation:none}*{transition:none!important}}
+@media(max-width:600px){
+header h1{font-size:23px}
+nav{gap:6px;padding:10px 8px}
+nav a{padding:8px 10px;font-size:11px}
+.hero h2{font-size:25px}
+section{padding:30px 14px}
+.card{width:100%}
+.photo-card{width:100%}
+.service-card,.post-card{width:100%}
+.admin-box{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#announcements">Announcements</a>
+<a href="#schedules">Schedules</a>
+<a href="#gallery">Gallery</a>
+<a href="#services">Services</a>
+<a href="#facebook">Contact</a>
+<a href="#admin">Admin Login</a>
+</nav>
+
+<header class="public-view">
+   <div class="header-content">
+
+<img src="c:\Users\Lenovo\Downloads\barangay-cinco-website-with-header-image\3179ad4a-a35d-4b14-a6fa-d0e86be61b59-removebg-preview.png" alt="Barangay Cinco Logo" class="header-logo">
+
+<h1>BARANGAY CINCO</h1>
+<p>Balayan, Batangas</p>
+</div>
+</header>
+
+
+
+<section id="home" class="captain public-view">
+<div class="captain-inner">
+<div class="captain-text">
+<h2 class="captain-welcome">Welcome to Barangay Cinco!</h2>
+<h3 class="captain-name">Hon. Rodrigo M. Quiambao</h3>
+<p class="captain-role">Barangay Chairman</p>
+<p class="captain-line">Your community, our responsibility.</p>
+<p>Stay updated with barangay announcements, schedules, and activities.</p>
+<div class="captain-actions">
+<a href="#announcements" class="button">Explore Updates</a>
+<a href="#facebook" class="button ghost">Contact the Barangay</a>
+</div>
+</div>
+<figure class="captain-photo">
+<img src="captain.webp" alt="Hon. Rodrigo M. Quiambao, Punong Barangay of Barangay Cinco" width="700" height="876">
+</figure>
+</div>
+</section>
+
+<section id="announcements" class="public-view">
+<div class="section-head"><h2 class="section-title">Latest Announcements</h2><button type="button" class="add-btn owner-only" data-add="announcement">+ Add Announcement</button></div>
+<div class="container" id="announcementList">
+<p class="empty">Loading announcements...</p>
+</div>
+</section>
+
+<section id="schedules" class="public-view">
+<div class="section-head"><h2 class="section-title">Upcoming Schedules</h2><button type="button" class="add-btn owner-only" data-add="schedule">+ Add Schedule</button></div>
+<div class="container" id="scheduleList">
+<p class="empty">Loading schedules...</p>
+</div>
+</section>
+
+<section id="gallery" class="public-view">
+<div class="section-head"><h2 class="section-title">Barangay Photo Gallery</h2><button type="button" class="add-btn owner-only" data-add="gallery">+ Add Gallery Picture</button></div>
+<div class="container" id="galleryList">
+<p class="empty">Loading pictures...</p>
+</div>
+</section>
+
+<section id="services" class="public-view">
+<div class="section-head"><h2 class="section-title">Barangay Services</h2><button type="button" class="add-btn owner-only" data-add="service">+ Add Service</button></div>
+<div class="container">
+
+<div class="service-card">
+<img class="service-img" src="c:\Users\Lenovo\Downloads\ojtbaranggay\barangay_clearance.jpg" alt="Barangay Clearance">
+<div class="service-body">
+<h3>Barangay Clearance</h3>
+<p class="service-label">Barangay Service</p>
+<p class="service-info">Needed for job applications, business permits, and other official transactions.</p>
+<a class="service-link" href="#facebook">Contact the Office &rarr;</a>
+</div>
+</div>
+
+<div class="service-card">
+<img class="service-img" src="c:\Users\Lenovo\Downloads\ojtbaranggay\residency.webp" alt="Certificate of Residency">
+<div class="service-body">
+<h3>Certificate of Residency</h3>
+<p class="service-label">Barangay Service</p>
+<p class="service-info">Proves that you are a resident of Barangay Cinco, for school, work, or government use.</p>
+<a class="service-link" href="#facebook">Contact the Office &rarr;</a>
+</div>
+</div>
+
+<div class="service-card">
+<img class="service-img" src="c:\Users\Lenovo\Downloads\ojtbaranggay\indigency.jpg" alt="Certificate of Indigency">
+<div class="service-body">
+<h3>Certificate of Indigency</h3>
+<p class="service-label">Barangay Service</p>
+<p class="service-info">For residents who need help with medical, school, or financial assistance. Ask the office for requirements.</p>
+<a class="service-link" href="#facebook">Contact the Office &rarr;</a>
+</div>
+</div>
+
+<div id="serviceList" style="display:contents"></div>
+
+</div>
+</section>
+
+<section id="facebook" class="facebook public-view">
+<h2 class="section-title">Contact</h2>
+<p class="contact-intro">Reach the Balayan offices for emergencies, public safety, and municipal services.</p>
+<div class="contact-grid">
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Barangay Office</div>
+<h3>Barangay District 5</h3>
+<a class="contact-phone" href="tel:043-774-5124"> (043) 774-5124</a>
+<a class="contact-email" href="mailto:barangaycincobalayan@gmail.com">barangaycincobalayan@gmail.com</a>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Law Enforcement</div>
+<h3>Balayan Municipal Police Station</h3>
+<a class="contact-phone" href="tel:09274348008">(0927) 434-8008</a>
+<a class="contact-phone" href="tel:09985985683">(0998) 598-5683</a>
+<a class="contact-email" href="mailto:balayan_policestation@yahoo.com">balayan_policestation@yahoo.com</a>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Corrections</div>
+<h3>Balayan Municipal Jail</h3>
+<a class="contact-phone" href="tel:09539344222">(0953) 934-4222</a>
+<a class="contact-phone" href="tel:09751248616">(0975) 124-8616</a>
+<a class="contact-email" href="mailto:r4a.balayanmj@bjmp.gov.ph">r4a.balayanmj@bjmp.gov.ph</a>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Fire &amp; Rescue</div>
+<h3>Balayan Fire Station</h3>
+<a class="contact-phone" href="tel:09156022053">(0915) 602-2053</a>
+<a class="contact-phone" href="tel:0434073512">(043) 407-3512</a>
+<a class="contact-email" href="mailto:balayanbfp@gmail.com">balayanbfp@gmail.com</a>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Maritime Safety</div>
+<h3>Coast Guard Balayan</h3>
+<a class="contact-phone" href="tel:09567303481">(0956) 730-3481</a>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-info">
+<div class="contact-label">Disaster Response</div>
+<h3>MDRRMO</h3>
+<a class="contact-phone" href="tel:09066364019">(0906) 636-4019</a>
+<a class="contact-email" href="mailto:balayandrrmo@gmail.com">balayandrrmo@gmail.com</a>
+</div>
+</div>
+</div>
+<div class="fb-follow">
+<p>Stay connected with Barangay Cinco.</p>
+<a class="fb-link" href="https://www.facebook.com/profile.php?id=61587144312109"
+target="_blank" rel="noopener noreferrer">Visit Our Facebook Page</a>
+</div>
+</section>
+
+<section id="admin" hidden>
+<h2 class="section-title">Owner Administration</h2>
+
+<div class="admin-box">
+
+<div id="loginPanel">
+<h3>Owner Login</h3>
+
+<form id="loginForm">
+<label>Email Address</label>
+<input type="email" id="email" required placeholder="Owner email">
+
+<label>Password</label>
+<input type="password" id="password" required placeholder="Password">
+
+<button class="btn green full" type="submit">Login</button>
+</form>
+
+<p class="small">Authorized owners only.</p>
+</div>
+
+<div id="adminPanel">
+
+
+<p id="ownerEmail"></p>
+<button class="btn red" id="logoutBtn">Logout</button>
+
+<hr style="margin:22px 0">
+
+<p class="small" style="margin:0 0 10px"><b>Show in admin:</b></p>
+<div class="admin-filter" id="adminFilter">
+<button type="button" class="filter-btn active" data-filter="all">All</button>
+<button type="button" class="filter-btn" data-filter="announcement">Announcements</button>
+<button type="button" class="filter-btn" data-filter="schedule">Schedules</button>
+<button type="button" class="filter-btn" data-filter="gallery">Gallery</button>
+</div>
+
+<div id="postsArea">
+<h3>Create Announcement / Schedule</h3>
+
+<form id="postForm">
+
+<label>Post Type</label>
+<select id="postType">
+<option value="announcement">Announcement</option>
+<option value="schedule">Schedule / Event</option>
+</select>
+
+<label>Title</label>
+<input type="text" id="postTitle" required maxlength="120">
+
+<label>Date</label>
+<input type="date" id="postDate" required>
+
+<label>Details</label>
+<textarea id="postDetails" required maxlength="5000"></textarea>
+
+<label>Picture (optional)</label>
+<input type="file" id="postImage" accept="image/jpeg,image/png,image/webp">
+<p class="small">Maximum 5 MB. JPEG, PNG, and WebP only. The picture shows at the top of the post.</p>
+
+<div id="postImagePreview" hidden>
+<img id="postImagePreviewImg" alt="Picture preview" style="width:100%;max-height:220px;object-fit:cover;border-radius:8px;margin-top:10px">
+<button class="btn red" type="button" id="removePostImage">Remove Picture</button>
+</div>
+
+<button class="btn green full" type="submit" id="postButton">
+Publish Post
+</button>
+
+<button class="btn gray full" type="button" id="cancelEdit" hidden>
+Cancel Editing
+</button>
+
+</form>
+
+<h3 style="margin-top:30px">Manage Posts</h3>
+<div id="adminList"></div>
+</div>
+
+<hr style="margin:25px 0" id="areaSep">
+
+<div id="galleryArea">
+<h3>Upload Gallery Pictures</h3>
+
+<label>Select Pictures</label>
+<input type="file" id="imageUpload" accept="image/jpeg,image/png,image/webp" multiple>
+
+<p class="small">Maximum 5 MB per picture. JPEG, PNG, and WebP only.</p>
+
+<label>Picture Caption</label>
+<input type="text" id="imageCaption" maxlength="150"
+placeholder="Example: Barangay Clean-Up Drive">
+
+<button class="btn green full" id="uploadBtn" type="button">
+Upload Pictures
+</button>
+
+<h3 style="margin-top:25px">Manage Gallery</h3>
+<div id="photoAdminList"></div>
+</div>
+
+</div>
+
+<p id="status"></p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Barangay Cinco</p>
+<p>Balayan, Batangas</p>
+<p>Official Barangay Information Website</p>
+</footer>
+
+<script type="module">
+
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+
+import {
+getAuth,
+signInWithEmailAndPassword,
+onAuthStateChanged,
+signOut
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+import {
+getFirestore,
+collection,
+doc,
+addDoc,
+updateDoc,
+deleteDoc,
+onSnapshot,
+query,
+orderBy,
+serverTimestamp,
+getDoc
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+
+
+
+/* =================================
+   FIREBASE CONFIGURATION
+   PALITAN NG SARILI NINYONG CONFIG
+================================= */
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDG5MnDrDmxj9BE1v614y3-F0zxGVb014Q",
+  authDomain: "barangay-cinco-webpage.firebaseapp.com",
+  projectId: "barangay-cinco-webpage",
+  storageBucket: "barangay-cinco-webpage.firebasestorage.app",
+  messagingSenderId: "514594484833",
+  appId: "1:514594484833:web:095538d2bedca855d77020"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+let currentUser = null;
+let editingId = null;
+let editingImage = "";
+let adminFilter = "all";
+let postImageRemoved = false;
+let posts = [];
+let photos = [];
+
+const $ = id => document.getElementById(id);
+
+const revealObserver = "IntersectionObserver" in window
+? new IntersectionObserver(entries => {
+entries.forEach(e => {
+if(e.isIntersecting) {
+e.target.classList.add("show");
+revealObserver.unobserve(e.target);
+}
+});
+},{threshold:0.12})
+: null;
+
+function reveal(el,i) {
+el.classList.add("reveal");
+el.style.setProperty("--d",Math.min(i || 0,6) * 0.08 + "s");
+if(revealObserver) revealObserver.observe(el);
+else el.classList.add("show");
+}
+
+function formatDate(v) {
+const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+if(!m) return v || "";
+return new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString("en-PH",{month:"long",day:"numeric",year:"numeric"});
+}
+
+function status(message) {
+$("status").textContent = message;
+}
+
+function makeElement(tag, text, className) {
+const el = document.createElement(tag);
+if(text !== undefined) el.textContent = text;
+if(className) el.className = className;
+return el;
+}
+
+function askModal({title,message,confirmText,cancelText,danger,icon,input}) {
+
+return new Promise(resolve => {
+
+const overlay = makeElement("div",undefined,"modal-overlay");
+const box = makeElement("div",undefined,"modal-box" + (danger ? " danger" : ""));
+box.setAttribute("role","dialog");
+box.setAttribute("aria-modal","true");
+
+box.append(makeElement("div",icon || (danger ? "🗑️" : "✏️"),"modal-icon"));
+box.append(makeElement("h3",title));
+box.append(makeElement("p",message));
+
+let field = null;
+if(input !== undefined) {
+field = document.createElement("input");
+field.type = "text";
+field.maxLength = 150;
+field.value = input;
+box.append(field);
+}
+
+const actions = makeElement("div",undefined,"modal-actions");
+
+const close = result => {
+document.removeEventListener("keydown",onKey);
+overlay.remove();
+document.body.style.overflow = "";
+resolve(result);
+};
+
+const cancelBtn = makeButton(cancelText || "Cancel","gray",() => close(false));
+const okBtn = makeButton(confirmText || "Yes, Continue",danger ? "red" : "green",() => close(field ? field.value : true));
+
+const onKey = e => {
+if(e.key === "Escape") close(false);
+if(e.key === "Enter" && field) close(field.value);
+};
+document.addEventListener("keydown",onKey);
+
+actions.append(cancelBtn,okBtn);
+box.append(actions);
+overlay.append(box);
+overlay.addEventListener("click",e => { if(e.target === overlay) close(false); });
+
+document.body.append(overlay);
+document.body.style.overflow = "hidden";
+(field || okBtn).focus();
+
+});
+
+}
+
+function makeButton(text, className, callback) {
+const btn = makeElement("button", text, "btn " + className);
+btn.type = "button";
+btn.addEventListener("click", callback);
+return btn;
+}
+
+/* =================================
+   PAGE ROUTING (Admin is its own page)
+================================= */
+
+function route() {
+
+const isAdmin = location.hash === "#admin";
+
+document.querySelectorAll(".public-view").forEach(el => {
+el.hidden = isAdmin;
+});
+
+$("admin").hidden = !isAdmin;
+document.body.classList.toggle("admin-mode", isAdmin);
+
+if(isAdmin) {
+window.scrollTo(0,0);
+} else if(location.hash) {
+const target = document.getElementById(location.hash.slice(1));
+if(target) target.scrollIntoView();
+} else {
+window.scrollTo(0,0);
+}
+
+}
+
+window.addEventListener("hashchange", route);
+route();
+
+const navLinks = Array.from(document.querySelectorAll("nav a"));
+let navLockUntil = 0;
+
+function setActiveNav(hash) {
+navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === hash));
+}
+
+function updateNav() {
+
+document.querySelector("nav").classList.toggle("scrolled", window.scrollY > 40);
+
+// Admin page is its own view
+if(document.body.classList.contains("admin-mode")) return setActiveNav("#admin");
+
+// Right after a click, keep the clicked item red while the page scrolls there
+if(Date.now() < navLockUntil) return;
+
+let current = "#home";
+
+navLinks.forEach(a => {
+const target = document.querySelector(a.getAttribute("href"));
+if(!target || target.hidden || target.offsetParent === null) return;
+if(target.getBoundingClientRect().top <= 120) current = a.getAttribute("href");
+});
+
+// At the very bottom, the last section counts even if it is short
+if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+const last = navLinks.filter(a => a.getAttribute("href") !== "#admin").pop();
+if(last) current = last.getAttribute("href");
+}
+
+setActiveNav(current);
+
+}
+
+navLinks.forEach(a => a.addEventListener("click",() => {
+navLockUntil = Date.now() + 900;
+setActiveNav(a.getAttribute("href"));
+}));
+
+window.addEventListener("scroll", updateNav);
+window.addEventListener("hashchange", () => setTimeout(updateNav,0));
+window.addEventListener("load", updateNav);
+updateNav();
+
+/* =================================
+   OWNER VERIFICATION
+================================= */
+
+const OWNER_EMAIL = "barangayhallcinco123@gmail.com";
+
+async function checkOwner(user) {
+    if (user.email !== OWNER_EMAIL) {
+        return false;
+    }
+
+    const ownerRef = doc(db, "admins", user.uid);
+    const ownerSnap = await getDoc(ownerRef);
+
+    return ownerSnap.exists() &&
+           ownerSnap.data().active === true;
+}
+
+onAuthStateChanged(auth, async user => {
+
+currentUser = null;
+document.body.classList.remove("owner-mode");
+$("adminPanel").style.display = "none";
+$("loginPanel").style.display = "block";
+
+if(!user) return;
+
+try {
+const allowed = await checkOwner(user);
+
+if(allowed) {
+currentUser = user;
+$("loginPanel").style.display = "none";
+$("adminPanel").style.display = "block";
+$("ownerEmail").textContent = user.email;
+document.body.classList.add("owner-mode");
+applyAdminFilter();
+renderPhotoAdmin();
+} else {
+await signOut(auth);
+status("Access denied. Authorized owners only.");
+}
+
+} catch(error) {
+console.error(error);
+status("Unable to verify owner access.");
+}
+
+});
+
+/* =================================
+   LOGIN
+================================= */
+
+$("loginForm").addEventListener("submit", async e => {
+e.preventDefault();
+
+status("Checking account...");
+
+try {
+await signInWithEmailAndPassword(
+auth,
+$("email").value.trim(),
+$("password").value
+);
+status("Login successful.");
+} catch(error) {
+console.error(error);
+status("Login failed. Check your email and password.");
+}
+});
+
+$("logoutBtn").addEventListener("click", async () => {
+await signOut(auth);
+status("Logged out.");
+});
+
+/* =================================
+   REAL-TIME POSTS
+================================= */
+
+const postsQuery = query(
+collection(db, "posts"),
+orderBy("createdAt", "desc")
+);
+
+onSnapshot(postsQuery, snapshot => {
+
+posts = snapshot.docs.map(d => ({
+id:d.id,
+...d.data()
+}));
+
+renderPublic();
+renderAdmin();
+
+}, error => {
+console.error(error);
+$("announcementList").textContent = "Unable to load announcements.";
+});
+
+function renderPublic() {
+
+const announcements = $("announcementList");
+const schedules = $("scheduleList");
+
+announcements.replaceChildren();
+schedules.replaceChildren();
+
+const a = posts.filter(p => p.type === "announcement");
+const s = posts.filter(p => p.type === "schedule");
+
+if(!a.length) announcements.append(makeElement("p","No announcements available.","empty"));
+if(!s.length) schedules.append(makeElement("p","No schedules available.","empty"));
+
+a.forEach((p,i) => announcements.append(createPostCard(p,i)));
+s.forEach((p,i) => schedules.append(createPostCard(p,i)));
+
+}
+
+function createPostCard(p,i) {
+
+const isSchedule = p.type === "schedule";
+const card = makeElement("div",undefined,"card post-card " + (isSchedule ? "is-schedule" : "is-announcement"));
+
+const banner = makeElement("div",p.image ? undefined : (isSchedule ? "📅" : "📢"),"post-banner");
+if(p.image) {
+banner.classList.add("has-image");
+const pic = document.createElement("img");
+pic.src = p.image;
+pic.alt = p.title || "Post picture";
+pic.loading = "lazy";
+banner.append(pic);
+}
+if(p.date) banner.append(makeElement("span",formatDate(p.date),"post-date"));
+card.append(banner);
+
+const body = makeElement("div",undefined,"post-body");
+body.append(makeElement("h3",p.title || ""));
+body.append(makeElement("p",isSchedule ? "Barangay Schedule" : "Barangay Announcement","post-label"));
+
+const details = makeElement("p",p.details || "","card-details");
+body.append(details);
+
+if((p.details || "").length > 140) {
+details.classList.add("clamp");
+const more = makeButton("Read more →","more-btn",() => {
+const collapsed = details.classList.toggle("clamp");
+more.textContent = collapsed ? "Read more →" : "Show less";
+});
+body.append(more);
+}
+
+card.append(body);
+
+reveal(card,i);
+return card;
+
+}
+
+/* =================================
+   CREATE / EDIT POSTS
+================================= */
+
+function updatePostImagePreview() {
+
+const file = $("postImage").files[0];
+let src = "";
+
+if(file) src = URL.createObjectURL(file);
+else if(editingImage && !postImageRemoved) src = editingImage;
+
+$("postImagePreview").hidden = !src;
+if(src) $("postImagePreviewImg").src = src;
+
+}
+
+$("postImage").addEventListener("change",() => {
+
+const file = $("postImage").files[0];
+
+if(file && (!["image/jpeg","image/png","image/webp"].includes(file.type) || file.size > 5*1024*1024)) {
+$("postImage").value = "";
+status("Use a JPEG, PNG or WebP picture up to 5 MB.");
+}
+
+postImageRemoved = false;
+updatePostImagePreview();
+
+});
+
+$("removePostImage").addEventListener("click",() => {
+$("postImage").value = "";
+postImageRemoved = true;
+updatePostImagePreview();
+});
+
+$("postForm").addEventListener("submit", async e => {
+e.preventDefault();
+
+if(!currentUser) return status("Owner access required.");
+
+const data = {
+type:$("postType").value,
+title:$("postTitle").value.trim(),
+date:$("postDate").value,
+details:$("postDetails").value.trim()
+};
+
+$("postButton").disabled = true;
+
+try {
+
+const file = $("postImage").files[0];
+
+if(file) {
+status("Compressing picture...");
+data.image = await withTimeout(compressImage(file),20000,"compress");
+} else if(editingId && postImageRemoved) {
+data.image = "";
+}
+
+status("Saving post...");
+
+if(editingId) {
+await withTimeout(updateDoc(doc(db,"posts",editingId),data),20000,"firestore-save");
+status("Post updated successfully.");
+} else {
+await withTimeout(addDoc(collection(db,"posts"),{
+...data,
+createdAt:serverTimestamp(),
+createdBy:currentUser.uid
+}),20000,"firestore-save");
+status("Post published successfully.");
+}
+
+resetForm();
+
+} catch(error) {
+console.error(error);
+status("Could not save post: " + ((error && (error.code || error.message)) || "check your connection."));
+}
+
+$("postButton").disabled = false;
+
+});
+
+function resetForm() {
+editingId = null;
+editingImage = "";
+postImageRemoved = false;
+$("postForm").reset();
+if(adminFilter === "announcement" || adminFilter === "schedule") $("postType").value = adminFilter;
+$("postImagePreview").hidden = true;
+$("postButton").textContent = "Publish Post";
+$("cancelEdit").hidden = true;
+}
+
+$("cancelEdit").addEventListener("click",async () => {
+const ok = await askModal({
+title:"Cancel editing?",
+message:"Are you sure you want to cancel? Your unsaved changes will be lost.",
+confirmText:"Yes, Cancel Editing",
+cancelText:"Keep Editing",
+icon:"⚠️"
+});
+if(ok) resetForm();
+});
+
+function updateFilterCounts() {
+
+const counts = {
+all: posts.length + photos.length,
+announcement: posts.filter(p => p.type === "announcement").length,
+schedule: posts.filter(p => p.type === "schedule").length,
+gallery: photos.length
+};
+const names = {all:"All",announcement:"Announcements",schedule:"Schedules",gallery:"Gallery"};
+
+document.querySelectorAll("#adminFilter .filter-btn").forEach(btn => {
+const f = btn.dataset.filter;
+btn.textContent = names[f] + " (" + counts[f] + ")";
+btn.classList.toggle("active", f === adminFilter);
+});
+
+}
+
+function applyAdminFilter() {
+
+const showPosts = adminFilter !== "gallery";
+const showGallery = adminFilter === "all" || adminFilter === "gallery";
+
+$("postsArea").hidden = !showPosts;
+$("galleryArea").hidden = !showGallery;
+$("areaSep").hidden = adminFilter !== "all";
+
+updateFilterCounts();
+renderAdmin();
+
+}
+
+document.querySelectorAll("#adminFilter .filter-btn").forEach(btn => {
+btn.addEventListener("click",() => {
+adminFilter = btn.dataset.filter;
+
+// New posts start with the type that is being filtered
+if(!editingId && (adminFilter === "announcement" || adminFilter === "schedule")) {
+$("postType").value = adminFilter;
+}
+
+applyAdminFilter();
+});
+});
+
+function renderAdmin() {
+
+if(!currentUser) return;
+
+updateFilterCounts();
+
+const list = $("adminList");
+list.replaceChildren();
+
+const shown = adminFilter === "all" || adminFilter === "gallery"
+? posts
+: posts.filter(p => p.type === adminFilter);
+
+if(!shown.length) {
+list.append(makeElement("p",adminFilter === "announcement" ? "No announcements yet."
+: adminFilter === "schedule" ? "No schedules yet." : "No posts yet.","empty"));
+return;
+}
+
+shown.forEach(p => {
+
+const item = makeElement("div",undefined,"admin-post");
+if(p.image) {
+const thumb = document.createElement("img");
+thumb.src = p.image;
+thumb.alt = p.title || "Post picture";
+thumb.style.cssText = "width:100%;max-height:140px;object-fit:cover;border-radius:6px;margin-bottom:10px";
+item.append(thumb);
+}
+item.append(makeElement("h4",p.title || ""));
+item.append(makeElement("p","Type: " + p.type));
+item.append(makeElement("p","Date: " + p.date));
+item.append(makeElement("p",p.details || ""));
+
+item.append(
+makeButton("Edit","yellow",async () => {
+const ok = await askModal({
+title:"Edit this post?",
+message:"Are you sure you want to edit this post?",
+confirmText:"Yes, Edit",
+cancelText:"Cancel"
+});
+if(!ok) return;
+editingId = p.id;
+editingImage = p.image || "";
+postImageRemoved = false;
+$("postImage").value = "";
+updatePostImagePreview();
+$("postType").value = p.type;
+$("postTitle").value = p.title;
+$("postDate").value = p.date;
+$("postDetails").value = p.details;
+$("postButton").textContent = "Save Changes";
+$("cancelEdit").hidden = false;
+$("admin").scrollIntoView({behavior:"smooth"});
+})
+);
+
+item.append(
+makeButton("Delete","red",async () => {
+if(!currentUser) return;
+const ok = await askModal({
+title:"Delete this post?",
+message:"Are you sure you want to delete this post? This cannot be undone.",
+confirmText:"Yes, Delete",
+cancelText:"Cancel",
+danger:true
+});
+if(!ok) return;
+try {
+await deleteDoc(doc(db,"posts",p.id));
+status("Post deleted.");
+} catch(error) {
+status("Unable to delete post.");
+}
+})
+);
+
+list.append(item);
+
+});
+
+}
+
+/* =================================
+   IMAGE COMPRESSION
+================================= */
+
+function compressImage(file) {
+
+return new Promise((resolve,reject) => {
+
+const reader = new FileReader();
+
+reader.onload = e => {
+
+const img = new Image();
+
+img.onload = () => {
+
+// Firestore documents max out at 1 MB, so shrink until the picture fits
+const LIMIT = 800 * 1024;
+let max = 1000;
+let quality = 0.75;
+let dataUrl = "";
+
+for(let attempt = 0; attempt < 8; attempt++) {
+
+const scale = Math.min(1,max / Math.max(img.width,img.height));
+const canvas = document.createElement("canvas");
+canvas.width = Math.round(img.width * scale);
+canvas.height = Math.round(img.height * scale);
+
+const ctx = canvas.getContext("2d");
+ctx.fillStyle = "#ffffff";
+ctx.fillRect(0,0,canvas.width,canvas.height);
+ctx.drawImage(img,0,0,canvas.width,canvas.height);
+
+dataUrl = canvas.toDataURL("image/jpeg",quality);
+
+if(dataUrl.length <= LIMIT) return resolve(dataUrl);
+
+max = Math.round(max * 0.85);
+quality = Math.max(0.5,quality - 0.05);
+
+}
+
+reject(new Error("Picture is too detailed to shrink enough."));
+
+};
+
+img.onerror = () => reject(new Error("Could not read this picture."));
+img.src = e.target.result;
+
+};
+
+reader.onerror = () => reject(new Error("Could not read this file."));
+reader.readAsDataURL(file);
+
+});
+
+}
+
+/* =================================
+   UPLOAD IMAGES
+================================= */
+
+function withTimeout(promise, ms, stepName) {
+return Promise.race([
+promise,
+new Promise((_,reject) => setTimeout(() => {
+const e = new Error(stepName + " timed out");
+e.code = "timeout/" + stepName;
+reject(e);
+}, ms))
+]);
+}
+
+// Fail fast instead of retrying silently for 10 minutes
+
+$("uploadBtn").addEventListener("click", async () => {
+
+if(!currentUser) return status("Owner access required.");
+
+const files = Array.from($("imageUpload").files);
+const caption = $("imageCaption").value.trim();
+
+if(!files.length) return status("Select pictures first.");
+
+if(files.some(f => !["image/jpeg","image/png","image/webp"].includes(f.type) || f.size > 5*1024*1024)) {
+return status("Use JPEG, PNG or WebP images up to 5 MB each.");
+}
+
+$("uploadBtn").disabled = true;
+
+let successful = 0;
+let lastError = "";
+
+for(let i = 0; i < files.length; i++) {
+
+const file = files[i];
+const label = "(" + (i+1) + "/" + files.length + ") ";
+
+try {
+
+status(label + "Compressing picture...");
+const dataUrl = await withTimeout(compressImage(file), 20000, "compress");
+
+status(label + "Saving to gallery...");
+await withTimeout(addDoc(collection(db,"photos"),{
+image:dataUrl,
+caption:caption || file.name,
+createdAt:serverTimestamp(),
+createdBy:currentUser.uid
+}), 20000, "firestore-save");
+
+successful++;
+
+} catch(error) {
+console.error("Upload failed for", file.name, error);
+lastError = (error && (error.code || error.message)) || "unknown error";
+}
+
+}
+
+$("uploadBtn").disabled = false;
+
+if(successful === files.length) {
+$("imageUpload").value = "";
+$("imageCaption").value = "";
+status(successful + " picture(s) uploaded successfully.");
+} else {
+status(successful + " of " + files.length + " uploaded. Error: " + lastError);
+}
+
+});
+
+/* =================================
+   REAL-TIME GALLERY
+================================= */
+
+const photoQuery = query(
+collection(db,"photos"),
+orderBy("createdAt","desc")
+);
+
+onSnapshot(photoQuery,snapshot => {
+
+photos = snapshot.docs.map(d => ({
+id:d.id,
+...d.data()
+}));
+
+renderGallery();
+renderPhotoAdmin();
+
+},error => {
+console.error(error);
+$("galleryList").textContent = "Unable to load gallery.";
+});
+
+function renderGallery() {
+
+const list = $("galleryList");
+list.replaceChildren();
+
+if(!photos.length) {
+list.append(makeElement("p","No pictures uploaded yet.","empty"));
+return;
+}
+
+photos.forEach((p,i) => {
+
+const card = makeElement("div",undefined,"photo-card");
+card.tabIndex = 0;
+card.setAttribute("role","button");
+card.setAttribute("aria-label","View picture " + (p.caption || ""));
+
+const wrap = makeElement("div",undefined,"photo-wrap");
+
+const img = document.createElement("img");
+img.src = p.image;
+img.alt = p.caption || "Barangay photo";
+img.loading = "lazy";
+
+wrap.append(img);
+card.append(wrap);
+card.append(makeElement("div",undefined,"photo-view"));
+card.append(makeElement("span","Gallery","photo-badge"));
+
+const info = makeElement("div",undefined,"photo-info");
+if(p.caption) info.append(makeElement("h3",p.caption,"photo-caption"));
+info.append(makeElement("span","View Picture →","photo-more"));
+card.append(info);
+
+card.addEventListener("click",() => openLightbox(i));
+card.addEventListener("keydown",e => {
+if(e.key === "Enter" || e.key === " ") {
+e.preventDefault();
+openLightbox(i);
+}
+});
+
+reveal(card,i);
+list.append(card);
+
+});
+
+}
+
+function renderPhotoAdmin() {
+
+if(!currentUser) return;
+
+updateFilterCounts();
+
+const list = $("photoAdminList");
+list.replaceChildren();
+
+if(!photos.length) {
+list.append(makeElement("p","No pictures uploaded.","empty"));
+return;
+}
+
+photos.forEach(p => {
+
+const item = makeElement("div",undefined,"admin-post");
+
+const img = document.createElement("img");
+img.src = p.image;
+img.alt = p.caption || "Gallery picture";
+img.style.cssText = "width:100px;height:75px;object-fit:cover;border-radius:5px";
+
+item.append(img);
+item.append(makeElement("p",p.caption || ""));
+
+item.append(
+makeButton("Edit","yellow",() => {
+
+if(!currentUser) return;
+
+formModal({
+title:"Edit this picture?",
+icon:"✏️",
+submitText:"Yes, Save",
+preview:p.image,
+fields:[
+{key:"caption",label:"Picture Caption",type:"text",maxLength:150,value:p.caption || ""},
+{key:"image",label:"Replace Picture (optional)",type:"file",accept:"image/jpeg,image/png,image/webp"}
+],
+onSubmit: async (v,progress) => {
+
+const data = {caption:v.caption};
+
+if(v.image[0]) {
+progress("Compressing picture...");
+data.image = await withTimeout(compressImage(v.image[0]),20000,"compress");
+}
+
+progress("Saving...");
+await withTimeout(updateDoc(doc(db,"photos",p.id),data),20000,"firestore-save");
+
+toast("Picture updated.");
+
+}
+});
+
+})
+);
+
+item.append(
+makeButton("Delete Picture","red",async () => {
+
+if(!currentUser) return;
+
+const ok = await askModal({
+title:"Delete this picture?",
+message:"Are you sure you want to delete this picture? This cannot be undone.",
+confirmText:"Yes, Delete",
+cancelText:"Cancel",
+danger:true
+});
+if(!ok) return;
+
+try {
+
+await deleteDoc(doc(db,"photos",p.id));
+
+status("Picture deleted.");
+
+} catch(error) {
+console.error(error);
+status("Unable to delete picture.");
+}
+
+})
+);
+
+list.append(item);
+
+});
+
+}
+
+/* =================================
+   GALLERY LIGHTBOX
+================================= */
+
+const lightbox = document.createElement("div");
+lightbox.id = "lightbox";
+lightbox.hidden = true;
+lightbox.innerHTML =
+'<button type="button" class="lb-close" aria-label="Close">✕</button>' +
+'<button type="button" class="lb-prev" aria-label="Previous picture">‹</button>' +
+'<img class="lb-img" alt="">' +
+'<button type="button" class="lb-next" aria-label="Next picture">›</button>' +
+'<p class="lb-caption"></p>';
+document.body.append(lightbox);
+
+let lbIndex = 0;
+
+function showLightbox() {
+const p = photos[lbIndex];
+if(!p) return closeLightbox();
+const img = lightbox.querySelector(".lb-img");
+img.src = p.image;
+img.alt = p.caption || "Barangay photo";
+lightbox.querySelector(".lb-caption").textContent = p.caption || "";
+const many = photos.length > 1;
+lightbox.querySelector(".lb-prev").hidden = !many;
+lightbox.querySelector(".lb-next").hidden = !many;
+}
+
+function openLightbox(i) {
+lbIndex = i;
+showLightbox();
+lightbox.hidden = false;
+document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+lightbox.hidden = true;
+document.body.style.overflow = "";
+}
+
+function stepLightbox(d) {
+if(!photos.length) return;
+lbIndex = (lbIndex + d + photos.length) % photos.length;
+showLightbox();
+}
+
+lightbox.addEventListener("click",e => { if(e.target === lightbox) closeLightbox(); });
+lightbox.querySelector(".lb-close").addEventListener("click",closeLightbox);
+lightbox.querySelector(".lb-prev").addEventListener("click",() => stepLightbox(-1));
+lightbox.querySelector(".lb-next").addEventListener("click",() => stepLightbox(1));
+
+document.addEventListener("keydown",e => {
+if(lightbox.hidden) return;
+if(e.key === "Escape") closeLightbox();
+if(e.key === "ArrowLeft") stepLightbox(-1);
+if(e.key === "ArrowRight") stepLightbox(1);
+});
+
+/* =================================
+   INTERACTIVE SERVICES
+   (hover on computer, tap on phone)
+================================= */
+
+document.querySelectorAll(".service-card").forEach((card,i) => {
+
+reveal(card,i);
+
+const toggle = () => {
+const open = card.classList.toggle("open");
+card.setAttribute("aria-expanded",open);
+};
+
+card.addEventListener("click",toggle);
+card.addEventListener("keydown",e => {
+if(e.key === "Enter" || e.key === " ") {
+e.preventDefault();
+toggle();
+}
+});
+
+});
+
+
+/* =================================
+   OWNER QUICK-ADD (main page)
+================================= */
+
+let services = [];
+
+function toast(message) {
+const t = $("toast");
+t.textContent = message;
+t.classList.add("show");
+clearTimeout(toast.timer);
+toast.timer = setTimeout(() => t.classList.remove("show"),3500);
+}
+
+function validImage(file) {
+return file && ["image/jpeg","image/png","image/webp"].includes(file.type) && file.size <= 5*1024*1024;
+}
+
+function todayLocal() {
+return new Date(Date.now() - new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+}
+
+function formModal({title,icon,fields,submitText,onSubmit,preview}) {
+
+const overlay = makeElement("div",undefined,"modal-overlay");
+const box = makeElement("div",undefined,"modal-box form-modal");
+box.setAttribute("role","dialog");
+box.setAttribute("aria-modal","true");
+
+box.append(makeElement("div",icon || "➕","modal-icon"));
+box.append(makeElement("h3",title));
+
+if(preview) {
+const pv = document.createElement("img");
+pv.src = preview;
+pv.alt = "Current picture";
+pv.style.cssText = "width:100%;max-height:200px;object-fit:cover;border-radius:10px;margin-top:6px";
+box.append(pv);
+}
+
+const form = document.createElement("form");
+const inputs = {};
+
+fields.forEach(f => {
+form.append(makeElement("label",f.label));
+const el = document.createElement(f.type === "textarea" ? "textarea" : "input");
+if(f.type !== "textarea") el.type = f.type;
+if(f.required) el.required = true;
+if(f.multiple) el.multiple = true;
+if(f.accept) el.accept = f.accept;
+if(f.maxLength) el.maxLength = f.maxLength;
+if(f.placeholder) el.placeholder = f.placeholder;
+if(f.value !== undefined) el.value = f.value;
+inputs[f.key] = el;
+form.append(el);
+});
+
+const error = makeElement("p",undefined,"modal-error");
+error.hidden = true;
+form.append(error);
+
+let busy = false;
+
+const close = () => {
+document.removeEventListener("keydown",onKey);
+overlay.remove();
+document.body.style.overflow = "";
+};
+
+const onKey = e => { if(e.key === "Escape" && !busy) close(); };
+document.addEventListener("keydown",onKey);
+
+const actions = makeElement("div",undefined,"modal-actions");
+const cancelBtn = makeButton("Cancel","gray",() => { if(!busy) close(); });
+const okBtn = makeButton(submitText || "Save","green",() => {});
+okBtn.type = "submit";
+actions.append(cancelBtn,okBtn);
+form.append(actions);
+
+form.addEventListener("submit", async e => {
+
+e.preventDefault();
+if(busy) return;
+
+const values = {};
+for(const f of fields) {
+const el = inputs[f.key];
+if(f.type === "file") {
+values[f.key] = Array.from(el.files);
+if(values[f.key].some(file => !validImage(file))) {
+error.textContent = "Use JPEG, PNG or WebP pictures up to 5 MB each.";
+error.hidden = false;
+return;
+}
+} else {
+values[f.key] = el.value.trim();
+}
+}
+
+busy = true;
+okBtn.disabled = cancelBtn.disabled = true;
+error.hidden = true;
+const original = okBtn.textContent;
+
+try {
+await onSubmit(values,msg => { okBtn.textContent = msg; });
+close();
+} catch(err) {
+console.error(err);
+const code = (err && (err.code || err.message)) || "unknown error";
+error.textContent = /permission/i.test(code)
+? "Not allowed by the database rules (" + code + ")."
+: "Could not save: " + code;
+error.hidden = false;
+busy = false;
+okBtn.disabled = cancelBtn.disabled = false;
+okBtn.textContent = original;
+}
+
+});
+
+box.append(form);
+overlay.append(box);
+document.body.append(overlay);
+document.body.style.overflow = "hidden";
+(Object.values(inputs)[0]).focus();
+
+}
+
+function addPostModal(type) {
+
+const isSchedule = type === "schedule";
+
+formModal({
+title:isSchedule ? "Add Schedule" : "Add Announcement",
+icon:isSchedule ? "📅" : "📢",
+submitText:"Publish",
+fields:[
+{key:"title",label:"Title",type:"text",required:true,maxLength:120},
+{key:"date",label:"Date",type:"date",required:true,value:todayLocal()},
+{key:"details",label:"Details",type:"textarea",required:true,maxLength:5000},
+{key:"image",label:"Picture (optional)",type:"file",accept:"image/jpeg,image/png,image/webp"}
+],
+onSubmit: async (v,progress) => {
+
+const data = {type,title:v.title,date:v.date,details:v.details};
+
+if(v.image[0]) {
+progress("Compressing picture...");
+data.image = await withTimeout(compressImage(v.image[0]),20000,"compress");
+}
+
+progress("Saving...");
+await withTimeout(addDoc(collection(db,"posts"),{
+...data,
+createdAt:serverTimestamp(),
+createdBy:currentUser.uid
+}),20000,"firestore-save");
+
+toast(isSchedule ? "Schedule published." : "Announcement published.");
+
+}
+});
+
+}
+
+function addGalleryModal() {
+
+formModal({
+title:"Add Gallery Pictures",
+icon:"🖼️",
+submitText:"Upload",
+fields:[
+{key:"files",label:"Select Pictures",type:"file",required:true,multiple:true,accept:"image/jpeg,image/png,image/webp"},
+{key:"caption",label:"Picture Caption",type:"text",maxLength:150,placeholder:"Example: Barangay Clean-Up Drive"}
+],
+onSubmit: async (v,progress) => {
+
+for(let i = 0; i < v.files.length; i++) {
+
+const file = v.files[i];
+const label = "(" + (i+1) + "/" + v.files.length + ") ";
+
+progress(label + "Compressing...");
+const dataUrl = await withTimeout(compressImage(file),20000,"compress");
+
+progress(label + "Saving...");
+await withTimeout(addDoc(collection(db,"photos"),{
+image:dataUrl,
+caption:v.caption || file.name,
+createdAt:serverTimestamp(),
+createdBy:currentUser.uid
+}),20000,"firestore-save");
+
+}
+
+toast(v.files.length + " picture(s) uploaded.");
+
+}
+});
+
+}
+
+function addServiceModal() {
+
+formModal({
+title:"Add Barangay Service",
+icon:"🏛️",
+submitText:"Add Service",
+fields:[
+{key:"name",label:"Service Name",type:"text",required:true,maxLength:120,placeholder:"Example: Business Permit"},
+{key:"description",label:"Description",type:"textarea",required:true,maxLength:1000},
+{key:"image",label:"Picture (optional)",type:"file",accept:"image/jpeg,image/png,image/webp"}
+],
+onSubmit: async (v,progress) => {
+
+const data = {name:v.name,description:v.description};
+
+if(v.image[0]) {
+progress("Compressing picture...");
+data.image = await withTimeout(compressImage(v.image[0]),20000,"compress");
+}
+
+progress("Saving...");
+await withTimeout(addDoc(collection(db,"services"),{
+...data,
+createdAt:serverTimestamp(),
+createdBy:currentUser.uid
+}),20000,"firestore-save");
+
+toast("Service added.");
+
+}
+});
+
+}
+
+document.querySelectorAll(".add-btn").forEach(btn => {
+btn.addEventListener("click",() => {
+
+if(!currentUser) return;
+
+const kind = btn.dataset.add;
+if(kind === "announcement" || kind === "schedule") addPostModal(kind);
+else if(kind === "gallery") addGalleryModal();
+else if(kind === "service") addServiceModal();
+
+});
+});
+
+/* ---- owner-added services ---- */
+
+function renderServices() {
+
+const list = $("serviceList");
+list.replaceChildren();
+
+services.forEach((sv,i) => {
+
+const card = makeElement("div",undefined,"service-card");
+
+if(sv.image) {
+const img = document.createElement("img");
+img.className = "service-img";
+img.src = sv.image;
+img.alt = sv.name || "Barangay service";
+img.loading = "lazy";
+card.append(img);
+} else {
+card.append(makeElement("div","🏛️","service-img no-img"));
+}
+
+const body = makeElement("div",undefined,"service-body");
+body.append(makeElement("h3",sv.name || ""));
+body.append(makeElement("p","Barangay Service","service-label"));
+body.append(makeElement("p",sv.description || "","service-info"));
+
+const link = makeElement("a","Contact the Office →","service-link");
+link.href = "#facebook";
+body.append(link);
+card.append(body);
+
+card.append(makeButton("✕ Remove","card-remove owner-only",async () => {
+
+if(!currentUser) return;
+
+const ok = await askModal({
+title:"Delete this service?",
+message:"Are you sure you want to delete this service? This cannot be undone.",
+confirmText:"Yes, Delete",
+cancelText:"Cancel",
+danger:true
+});
+if(!ok) return;
+
+try {
+await deleteDoc(doc(db,"services",sv.id));
+toast("Service deleted.");
+} catch(error) {
+console.error(error);
+toast("Unable to delete service.");
+}
+
+}));
+
+reveal(card,i);
+list.append(card);
+
+});
+
+}
+
+onSnapshot(query(collection(db,"services"),orderBy("createdAt","asc")),snapshot => {
+
+services = snapshot.docs.map(d => ({id:d.id,...d.data()}));
+renderServices();
+
+},error => {
+console.error("Services unavailable:",error);
+});
+</script>
+
+<div id="toast" role="status"></div>
+</body>
+</html>
